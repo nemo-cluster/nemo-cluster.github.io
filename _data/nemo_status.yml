@@ -4,10 +4,10 @@
 ---
 status: success
 author: HPC Team Freiburg
-date: 2026-11-17
+date: 2026-11-27
 title: 'NEMO: normal operation'
 text: >
-  Security Update November 2026.3 applied.
+  Login to compute nodes is currently deactivated.
 ---
 
 # ---
