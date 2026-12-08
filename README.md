@@ -1,3 +1,3 @@
-# hpc-ufr.github.io
+#     nemo-cluster.github.io
 
-Website redirect from cluster to www.
+Website redirect uni-freiburg.de/rz.
